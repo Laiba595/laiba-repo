@@ -1,2 +1,2 @@
 # laiba-repo
-This is my repository
+This is laiba repository.
